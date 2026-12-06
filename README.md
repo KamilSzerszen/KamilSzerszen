@@ -1,9 +1,25 @@
-## Hey, I'm Kamil 👋
+## Kamil Szerszeń · Java Backend Developer
 
-I code in **Java**. Nothing fancy here — just code that speaks for itself.  
+📍 Rzeszów, Poland · open to Java backend roles (Rzeszów, Kraków, Lublin or remote) · [LinkedIn](https://www.linkedin.com/in/kamilszer)
 
-Originally from **Rzeszów**, but my creations travel far beyond 🌍.  
+**Stack:** Java 21 · Spring Boot · Spring Security · Spring Cloud Gateway · JPA/Hibernate · PostgreSQL · MySQL · Flyway/Liquibase · Keycloak · Docker · JUnit 5 · Mockito · Testcontainers · GitHub Actions
 
-Every project tells a story. Some are chaotic, some are sleek… all have a spark.  
-Curious? Take a peek 😏
+### 🔨 Now building: [Kajeto](https://github.com/KamilSzerszen/kajeto-backend)
 
+Backend for a mobile app for tradespeople (jobs, clients, payments, shopping lists).
+
+- microservices behind Spring Cloud Gateway, auth with Keycloak (OAuth2 / JWT)
+- tenant isolation: one tradesperson never sees another's data, with an isolation test on every resource
+- offline-ready data model: client-generated ids, optimistic locking (409), soft delete
+- architecture rules enforced by ArchUnit, 80% coverage gate in CI, every decision recorded as an ADR
+
+Built with AI pair programming (Claude Code): I own the scope, the architecture and the review of every change.
+
+### Earlier projects
+
+- [car-sharing-app](https://github.com/KamilSzerszen/car-sharing-app): car rental API with Stripe payments, Telegram notifications and scheduled jobs
+- [online-book-store-app](https://github.com/KamilSzerszen/online-book-store-app): bookstore API with JWT roles, cart and orders
+
+### Background
+
+3.5 years of commercial Spring Boot work (workforce, payroll and production systems) and several years in B2B sales, so I'm comfortable talking to the business side.
