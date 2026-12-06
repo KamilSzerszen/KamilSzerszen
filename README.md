@@ -13,6 +13,8 @@ Backend for a mobile app for tradespeople (jobs, clients, payments, shopping lis
 - offline-ready data model: client-generated ids, optimistic locking (409), soft delete
 - architecture rules enforced by ArchUnit, 80% coverage gate in CI, every decision recorded as an ADR
 
+The thin client for it is [kajeto-web](https://github.com/KamilSzerszen/kajeto-web): a mobile PWA in React and TypeScript with Keycloak login (Authorization Code + PKCE, tokens in `sessionStorage` only), API types generated from the backend's OpenAPI, and an end-to-end test that checks one tradesperson cannot see another's jobs.
+
 Built with AI pair programming (Claude Code): I own the scope, the architecture and the review of every change.
 
 ### Earlier projects
